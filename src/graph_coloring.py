@@ -94,7 +94,7 @@ def graph_coloring_oracle_sat_formula(nodes, edges, chromaticSpace, use_extended
 
 
 
-def graph_coloring_oracle_counters_OH(nodes, colors, edges, use_extendedEdges = False):
+def graph_coloring_oracle_counters_OH(nodes, edges, colors, use_extendedEdges = False):
 
     degree_count = {i: 0 for i in range(nodes)}
 
@@ -268,7 +268,7 @@ def graph_coloring_oracle_counters_OH(nodes, colors, edges, use_extendedEdges = 
 
 
 
-def graph_coloring_oracle_counters_bin(nodes, colors, edges, use_extendedEdges=False):
+def graph_coloring_oracle_counters_bin(nodes, edges, colors, use_extendedEdges=False):
     degree_count = {i: 0 for i in range(nodes)}
 
  
